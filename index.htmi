@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض أعمال مروان أحمد | مطور مواقع محترف</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- القائمة العلوية (المنيو) -->
+    <header>
+        <div class="logo">مروان أحمد</div>
+        <nav>
+            <a href="#">الرئيسية</a>
+            <a href="#projects">مشاريعي</a>
+            <a href="#contact">تواصل معي</a>
+        </nav>
+    </header>
+
+    <!-- القسم الرئيسي (الواجهة) -->
+    <section class="hero">
+        <h1>مرحباً بك في عالم البرمجة الاحترافي</h1>
+        <p>أنا مروان، مطور واجهات مستخدم وشغوف ببناء تطبيقات ومواقع ويب سريعة وحديثة.</p>
+        <a href="#projects" class="btn">تصفح مشاريعي</a>
+    </section>
+
+    <!-- قسم الخدمات والكروت -->
+    <section id="projects" class="services">
+        <h2>خدماتي الاحترافية</h2>
+        <div class="cards-container">
+            <div class="card">
+                <h3>تطوير المواقع</h3>
+                <p>بناء مواقع مخصصة للشركات والمحلات بأحدث التقنيات لضمان السرعة والأمان.</p>
+            </div>
+            <div class="card">
+                <h3>تصميم الواجهات</h3>
+                <p>تحويل الأفكار والاسكتشات إلى تصميمات صفحات ويب جذابة ومريحة للمستخدم.</p>
+            </div>
+            <div class="card">
+                <h3>تطوير الألعاب</h3>
+                <p>بناء وتطوير واجهات ألعاب رقمية تفاعلية ومميزة لتجربة مستخدم فريدة.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- تذييل الصفحة (Footer) -->
+    <footer>
+        <p>جميع الحقوق محفوظة © مروان أحمد 2026</p>
+    </footer>
+
+</body>
+</html>
